@@ -1,5 +1,7 @@
 # FluentFlow
 
+**Live Mobile & Web App:** https://pariveshkurmi.github.io/fluentflow/
+
 **FluentFlow** is an offline-first, privacy-focused speech conditioning and real-world practice web app built to help people overcome speech blocks, mid-sentence freezes, physical tension, and word avoidance.
 
 All audio recordings and progress logs stay **100% locally in your browser** (`IndexedDB` + `localStorage`)—no backend server, account login, or API keys are required.
