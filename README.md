@@ -55,7 +55,7 @@ Four interactive speaking tools powered by the Web Audio API:
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/pariveshkurmi/fluentflow.git
 cd fluentflow
 npm install
 ```
